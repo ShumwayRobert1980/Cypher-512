@@ -1,0 +1,23 @@
+
+<h2>/// BURN AFTER READING ///</h2>
+<p class="warning">LEVEL 2 ENCRYPTION: SHA-512 KDF + AES-256-GCM + HMAC-SHA256<br>
+MESSAGE SELFDESTRUCTS IN 60 SECONDS AFTER UNLOCKING</p>
+
+<h3>/// PASSPHRASE</h3>
+<input type="password" id="pass" placeholder="Enter shared secret..." autocomplete="off">
+
+<h3>/// ENCRYPT</h3>
+<textarea id="message" rows="4" placeholder="Your secret message..."></textarea>
+<button>[ LOCK IT UP ]</button>
+
+<h3>/// CIPHERED BLOB</h3>
+<div id="output"></div>
+
+<h3>/// DECRYPT</h3>
+<textarea id="decryptInput" rows="2" placeholder="Paste ciphered blob..."></textarea>
+<button>[ UNLOCK ]</button>
+<div id="timer">☠️ <span id="countdown">60</span>s UNTIL BURN ☠️</div>
+<div id="decrypted" style="margin-top:15px; color:#fff; font-size:1.1em; background:#220000; padding:15px; display:none;"></div>
+
+
+
